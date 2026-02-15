@@ -1,1 +1,3 @@
 Hello, git project first started
+
+My name is Rich
